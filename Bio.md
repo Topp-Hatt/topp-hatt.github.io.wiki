@@ -7,7 +7,7 @@
 
 ## Bio
 
-Hello, my name is Ryan Lowe. I am a 24 year old student of Eastern Washington University majoring in English with an emphasis on Creative Writing and minoring in Design. 
+Hello, my name is Ryan Lowe. I am a 24 year old student of Eastern Washington University majoring in English with an emphasis on Creative Writing and minoring in Design. My likes include board gaming and computer gaming of all kinds. 
 
 ## Education
 
