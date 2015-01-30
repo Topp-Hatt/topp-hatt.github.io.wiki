@@ -13,7 +13,7 @@ Hello, my name is Ryan Lowe. I am a 24 year old student of Eastern Washington Un
 
 1. Graduated from Fairmont Highschool in Kettering Ohio in 2008
 2. Graduated with an Associates degree of the Arts from Columbia Basin College in the Tri-Cities 
-3. Currently working towards a Bachelors degree in English with plans to graduate in the Summer
+3. Currently working towards a Bachelors degree in English from Eastern Washington University with plans to graduate in the Summer
 
 ## Experience
 
